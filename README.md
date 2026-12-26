@@ -57,8 +57,8 @@ frontend/
 Você precisa do Node.js 22.24 ou mais novo, um banco MongoDB e as chaves do [Google OAuth](https://console.cloud.google.com/apis/credentials), da YouTube Data API v3 e do [Cloudinary](https://cloudinary.com/).
 
 ```bash
-git clone https://github.com/Moises-Warlen/Moises-s-Music.git
-cd Moises-s-Music/backend
+git clone https://github.com/Moises-Warlen/player-de-musica-web.git
+cd player-de-musica-web/backend
 cp .env.example .env    # preencha as chaves
 npm install
 npm run dev
@@ -67,7 +67,7 @@ npm run dev
 Em outro terminal:
 
 ```bash
-cd Moises-s-Music/frontend
+cd player-de-musica-web/frontend
 npm install
 npm run dev
 ```
